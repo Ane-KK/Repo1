@@ -33,6 +33,8 @@ public class Demo2 {
 		//toString()
 		str.toString();
 		System.out.println(str);
+		
+		System.out.println("Hello world");
 
 	}
 
